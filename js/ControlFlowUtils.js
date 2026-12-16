@@ -1,6 +1,6 @@
 import { app } from "../../scripts/app.js";
 import { api } from "../../../scripts/api.js";
-import { $el } from "../../scripts/ui.js";
+const { $el } = window.comfyAPI.ui;
 import { ComfyWidgets } from "../../scripts/widgets.js";
 
 // Let it be known that I barely know what I'm doing with Javascript, so any help would be greatly appreciated
